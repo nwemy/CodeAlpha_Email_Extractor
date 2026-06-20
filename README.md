@@ -1,0 +1,1 @@
+A Python automation tool that reads a .txt file, uses regular expressions to identify and extract all email addresses within it, and writes the results to a new file. Built to practice file handling and pattern matching with the re module.
